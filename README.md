@@ -84,7 +84,6 @@ I'm **Lohith V**, a **BCA graduate** (Chikkanna Govt. Arts College, Bharathiar U
 
 **✨ Code. Learn. Build. Repeat.**
 
-
 <img alt="" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:7B2FF7,50:00C9FF,100:00F5A0&section=footer" width="100%"/>
 
 </div>
